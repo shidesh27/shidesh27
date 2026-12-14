@@ -66,21 +66,19 @@ I’m passionate about building efficient, automated infrastructure and learning
 
 # 🔗 Social Links 
 <p align="center">
-  <a href="mailto:omkarnerale2003@gmail.com">
+  <a href="mailto:shideshpatil27@gmail.com">
     <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/omkar-nerale-85730b317/">  
+  <a href="https://www.linkedin.com/in/shidesh-patil">  
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/omkarnerale18">  
+  <a href="https://github.com/shidesh27">  
     <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.instagram.com/omkar_nerale18/">  
+  <a href="https://www.instagram.com/shideshpatil27/">  
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
-  <a href="https://hub.docker.com/u/omkarnerale18">  
-    <img src="https://img.shields.io/badge/DockerHub-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  </a>
+
 </p>
 
 
