@@ -56,12 +56,14 @@ I’m passionate about building efficient, automated infrastructure and learning
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shidesh27&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=shidesh27&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true" alt="GitHub Statistics" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shidesh27&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shidesh27&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Programming Languages" height="165"/>
 
 </div>
+
 ---
+
 
 
 # 🔗 Social Links 
@@ -90,5 +92,5 @@ I’m passionate about building efficient, automated infrastructure and learning
 ---
 
 <p align="center">
-  ⭐ <i>“Automate everything that can be automated — efficiency is the soul of DevOps.”</i> ⭐
+  ⭐ <i>“🚀Every failure is a lesson, every deployment is progress, and every automation is an upgrade🚀.”</i> ⭐
 </p>
