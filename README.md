@@ -1,8 +1,9 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:3B0764,100:9333EA&height=220&section=header&text=SHIDESH%20PATIL%20%7C%20DevOps%20Engineer&fontSize=43&fontColor=ffffff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:240008,25:4A0018,55:800020,80:B88645,100:E5C078&height=240&section=header&text=SHIDESH%20PATIL&fontSize=52&fontColor=FFE5AC&animation=fadeIn&fontAlignY=38&desc=DEVOPS%20ENGINEER%20%7C%20CLOUD%20ENTHUSIAST&descAlignY=60&descSize=17" width="100%"/>
 </p>
+
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=700&color=C084FC&center=true&vCenter=true&width=750&height=70&lines=Aspiring+DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+%7C+Terraform+%7C+Ansible;Always+Learning+%26+Building"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=23&duration=3000&pause=800&color=E8C078&center=true&vCenter=true&width=750&height=60&lines=Aspiring+DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;Terraform+%7C+Jenkins+%7C+Ansible;Automate+%E2%80%A2+Deploy+%E2%80%A2+Scale"/>
 </p>
 
 # 👋 Hello, I'm **Shidesh Patil**  
