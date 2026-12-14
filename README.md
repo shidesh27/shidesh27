@@ -84,7 +84,7 @@ I’m passionate about building efficient, automated infrastructure and learning
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=omkarnerale18&label=Profile%20Views&color=0e75b6&style=flat" alt="omkarnerale18" />
+  <img src="https://komarev.com/ghpvc/?username=shidesh27&label=Profile%20Views&color=0e75b6&style=flat" alt="shidesh27" />
 </p>
 
 ---
